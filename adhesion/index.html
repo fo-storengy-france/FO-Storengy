@@ -126,15 +126,15 @@ footer b{color:var(--ink)}
       <label class="consent" id="consentBox"><input type="checkbox" id="consent"><span>J'accepte que ces informations servent uniquement au traitement de mon adhésion par FO Énergie Storengy.</span></label>
       <button class="btn" type="submit" data-goatcounter-click="adhesion-validee" data-goatcounter-title="Bulletin d'adhésion validé">Je valide mon adhésion</button>
       <div class="msg" id="msg">Merci de compléter les champs signalés en rouge.</div>
-      <p class="small">En validant, votre messagerie s'ouvre avec un message déjà rédigé pour Philippe GUIMARD, délégué syndical FO. Il vous reste à cliquer sur «&nbsp;Envoyer&nbsp;». Cette page ne conserve aucune donnée&nbsp;: vos informations partent uniquement dans ce message.</p>
+      <p class="small">En validant, votre messagerie s'ouvre avec un message déjà rédigé pour l'équipe FO Énergie Storengy. Il vous reste à cliquer sur «&nbsp;Envoyer&nbsp;». Cette page ne conserve aucune donnée&nbsp;: vos informations partent uniquement dans ce message.</p>
     </div>
   </form>
 
   <section class="done" id="done" aria-live="polite">
     <div class="ok">
       <h2>Merci et bienvenue&nbsp;!</h2>
-      <p style="margin:0">Votre message est prêt dans votre messagerie&nbsp;: pensez à cliquer sur «&nbsp;Envoyer&nbsp;». Je reviens vers vous très vite pour finaliser votre adhésion.</p>
-      <p class="small">Votre messagerie reste fermée&nbsp;? Copiez le récapitulatif ci-dessous et envoyez-le à <b>philippe.guimard@storengy.com</b>.</p>
+      <p style="margin:0">Votre message est prêt dans votre messagerie&nbsp;: pensez à cliquer sur «&nbsp;Envoyer&nbsp;». Nous revenons vers vous très vite pour finaliser votre adhésion.</p>
+      <p class="small">Votre messagerie reste fermée&nbsp;? Copiez le récapitulatif ci-dessous et envoyez-le à <b>fo-storengy@storengy.com</b>.</p>
       <pre id="recap"></pre>
       <button class="btn sec" type="button" id="copy">Copier le récapitulatif</button>
       <button class="btn sec" type="button" id="again" style="background:var(--vert-f)">Ouvrir à nouveau ma messagerie</button>
@@ -156,7 +156,7 @@ footer b{color:var(--ink)}
 
 <script>
 (function(){
-  var DEST='philippe.guimard@storengy.com';
+  var DEST='fo-storengy@storengy.com';
   var ids=['nom','prenom','tel','adrpro','adrperso','gf','nr','ech'];
   var f=document.getElementById('f'), msg=document.getElementById('msg');
   var mailto='';
@@ -174,7 +174,7 @@ footer b{color:var(--ink)}
     var d=new Date(), date=d.toLocaleDateString('fr-FR',{day:'2-digit',month:'2-digit',year:'numeric'});
     var nom=v('nom').toUpperCase(), prenom=v('prenom');
     var body=[
-      'Bonjour Philippe,','',
+      'Bonjour,','',
       'Je souhaite adhérer à FO Énergie Storengy (cotisation 2027 offerte).','',
       'Nom : '+nom,
       'Prénom : '+prenom,
