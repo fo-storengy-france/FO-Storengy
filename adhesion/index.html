@@ -152,8 +152,8 @@ footer b{color:var(--ink)}
       </div>
       <label for="tel">Téléphone <span class="req">*</span></label>
       <input type="tel" id="tel" autocomplete="tel" inputmode="tel" placeholder="06 12 34 56 78" required>
-      <label for="adrpro">Adresse professionnelle (site, service) <span class="req">*</span></label>
-      <textarea id="adrpro" required placeholder="Site, bâtiment, service…"></textarea>
+      <label for="adrpro">Site où vous travaillez <span class="req">*</span></label>
+      <input type="text" id="adrpro" required placeholder="Ex. : Chemery, Céré-la-Ronde, Gournay-sur-Aronde…">
       <label for="adrperso">Adresse personnelle <span class="req">*</span></label>
       <textarea id="adrperso" autocomplete="street-address" required placeholder="N°, rue, code postal, ville"></textarea>
     </div>
@@ -227,7 +227,7 @@ footer b{color:var(--ink)}
       'Nom : '+nom,
       'Prénom : '+prenom,
       'Téléphone : '+v('tel'),
-      'Adresse professionnelle : '+v('adrpro').replace(/\s*\n\s*/g,', '),
+      'Site : '+v('adrpro'),
       'Adresse personnelle : '+v('adrperso').replace(/\s*\n\s*/g,', '),
       'GF : '+v('gf'),
       'NR : '+v('nr'),
